@@ -1,0 +1,10 @@
+package edu.ucne.apidragonballapp.presentation.list
+
+import edu.ucne.apidragonballapp.domain.model.Planet
+
+data class PlanetListUiState(
+    val isLoading: Boolean = false,
+    val planets: List<Planet> = emptyList(),
+    val error: String? = null,
+    val filterName: String = ""
+)
